@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <!-- Pallet -->
+  <rect x="10" y="95" width="100" height="10" fill="#A87A4F"/>
+  <rect x="15" y="105" width="6" height="8" fill="#A87A4F"/>
+  <rect x="57" y="105" width="6" height="8" fill="#A87A4F"/>
+  <rect x="99" y="105" width="6" height="8" fill="#A87A4F"/>
+  <!-- Boxes stacked -->
+  <rect x="20" y="60" width="30" height="35" fill="#D6A77A" stroke="#8B5A2E" stroke-width="1.5"/>
+  <rect x="55" y="60" width="30" height="35" fill="#E0B587" stroke="#8B5A2E" stroke-width="1.5"/>
+  <rect x="35" y="25" width="35" height="35" fill="#C99668" stroke="#8B5A2E" stroke-width="1.5"/>
+  <rect x="75" y="25" width="25" height="35" fill="#D6A77A" stroke="#8B5A2E" stroke-width="1.5"/>
+  <line x1="35" y1="42" x2="70" y2="42" stroke="#8B5A2E" stroke-width="1"/>
+  <line x1="20" y1="77" x2="50" y2="77" stroke="#8B5A2E" stroke-width="1"/>
+</svg>

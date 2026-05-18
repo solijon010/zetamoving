@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <!-- Forklift -->
+  <rect x="20" y="60" width="40" height="35" fill="#FF6F42"/>
+  <rect x="55" y="45" width="8" height="50" fill="#3A3A3A"/>
+  <rect x="63" y="55" width="35" height="6" fill="#FFD700"/>
+  <rect x="63" y="70" width="35" height="6" fill="#FFD700"/>
+  <!-- Boxes on fork -->
+  <rect x="68" y="35" width="25" height="20" fill="#D6A77A" stroke="#8B5A2E" stroke-width="1.5"/>
+  <rect x="68" y="15" width="25" height="20" fill="#E0B587" stroke="#8B5A2E" stroke-width="1.5"/>
+  <!-- Wheels -->
+  <circle cx="28" cy="100" r="10" fill="#222"/>
+  <circle cx="52" cy="100" r="10" fill="#222"/>
+  <circle cx="28" cy="100" r="4" fill="#666"/>
+  <circle cx="52" cy="100" r="4" fill="#666"/>
+</svg>

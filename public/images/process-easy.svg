@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <circle cx="200" cy="200" r="160" fill="#E8EEFF"/>
+  <!-- Person walking -->
+  <g transform="translate(140,90)">
+    <!-- Cap -->
+    <ellipse cx="50" cy="20" rx="26" ry="10" fill="#1F8FE0"/>
+    <rect x="24" y="18" width="52" height="8" fill="#1F8FE0"/>
+    <!-- Head -->
+    <circle cx="50" cy="40" r="20" fill="#FFD9A8"/>
+    <!-- Body -->
+    <path d="M20 65 L80 65 L90 200 L10 200 Z" fill="#1F8FE0"/>
+    <!-- Apron -->
+    <path d="M30 65 L70 65 L72 150 L28 150 Z" fill="#1F6FA8"/>
+    <!-- Arm extended -->
+    <ellipse cx="115" cy="100" rx="40" ry="13" fill="#1F8FE0" transform="rotate(-10 115 100)"/>
+    <!-- Hand pointing -->
+    <circle cx="150" cy="90" r="12" fill="#FFD9A8"/>
+    <!-- Legs walking -->
+    <rect x="20" y="200" width="22" height="70" fill="#373660" transform="rotate(-5 31 235)"/>
+    <rect x="58" y="200" width="22" height="80" fill="#373660" transform="rotate(8 69 240)"/>
+  </g>
+  <!-- Box on floor -->
+  <rect x="240" y="290" width="80" height="60" fill="#FFB347" stroke="#D88A1E" stroke-width="2"/>
+  <!-- Leaves decoration -->
+  <g transform="translate(70,300)">
+    <path d="M0 0 Q10 -20 20 0 Q10 5 0 0 Z" fill="#FF6F42"/>
+    <path d="M15 -5 Q25 -25 35 -5 Q25 0 15 -5 Z" fill="#373660"/>
+  </g>
+</svg>
